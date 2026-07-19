@@ -1,0 +1,147 @@
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar .brand {
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-user {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.auth-page {
+  max-width: 320px;
+  margin: 40px auto;
+}
+
+.auth-form,
+.new-post-form,
+.comment-form,
+.dm-open-form,
+.dm-send-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #3897f0;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button:hover {
+  background: #2c7bc9;
+}
+
+.error-text {
+  color: #d32f2f;
+  font-size: 0.85rem;
+}
+
+.warn-text {
+  color: #b8860b;
+  font-size: 0.85rem;
+}
+
+.post-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.post-card img {
+  width: 100%;
+  display: block;
+}
+
+.post-author,
+.post-caption {
+  padding: 8px 12px;
+}
+
+.post-card a {
+  display: block;
+  padding: 8px 12px;
+  color: #3897f0;
+  text-decoration: none;
+}
+
+.comment-list,
+.message-list {
+  list-style: none;
+  padding: 0;
+}
+
+.comment-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.message-list li {
+  padding: 8px 12px;
+  border-radius: 12px;
+  margin-bottom: 6px;
+  max-width: 70%;
+}
+
+.message-list li.me {
+  background: #3897f0;
+  color: white;
+  margin-left: auto;
+}
+
+.message-list li.them {
+  background: #eee;
+}
+
+.moderation-queue ul {
+  list-style: none;
+  padding: 0;
+}
+
+.moderation-queue li {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.moderation-queue .reason {
+  color: #888;
+  font-size: 0.85rem;
+}
